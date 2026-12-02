@@ -1,8 +1,8 @@
 # cfnew 家宽订阅：CF 节点带路，落地是住宅宽带
 # 内核要 1.19.25 以上，老内核不认这类节点
 # 节点是网友共享的，掉线很正常，家宽自动会自己往下换
-# 生成时间 2026-12-02 19:59 CST，节点有效期以 VPN Gate 清单为准
-# 本文件由 GitHub Actions 自动生成，未走 Cloudflare Worker/Pages；家宽节点来自公开 VPN Gate 清单；实测连通 45/50 个节点（TCP 握手，2026-12-02 19:59 CST）
+# 生成时间 2026-12-02 21:57 CST，节点有效期以 VPN Gate 清单为准
+# 本文件由 GitHub Actions 自动生成，未走 Cloudflare Worker/Pages；家宽节点来自公开 VPN Gate 清单；实测连通 44/57 个节点（TCP 握手，2026-12-02 21:57 CST）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -430,8 +430,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "🏠 JP-家宽-02"
     type: openvpn
-    server: 203.133.220.104
-    port: 1731
+    server: 118.156.120.153
+    port: 1755
     proto: tcp
     username: vpn
     password: vpn
@@ -447,8 +447,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-03"
     type: openvpn
-    server: 106.161.52.157
-    port: 1688
+    server: 118.156.137.250
+    port: 1253
     proto: tcp
     username: vpn
     password: vpn
@@ -464,8 +464,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-04"
     type: openvpn
-    server: 182.170.170.150
-    port: 1841
+    server: 133.114.223.195
+    port: 1519
     proto: tcp
     username: vpn
     password: vpn
@@ -481,8 +481,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-05"
     type: openvpn
-    server: 219.104.84.18
-    port: 1926
+    server: 36.13.101.162
+    port: 1304
     proto: tcp
     username: vpn
     password: vpn
@@ -498,8 +498,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-06"
     type: openvpn
-    server: 111.234.171.25
-    port: 1910
+    server: 153.134.150.194
+    port: 1397
     proto: tcp
     username: vpn
     password: vpn
@@ -515,8 +515,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-07"
     type: openvpn
-    server: 118.237.60.91
-    port: 1805
+    server: 60.119.28.180
+    port: 1702
     proto: tcp
     username: vpn
     password: vpn
@@ -532,8 +532,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-08"
     type: openvpn
-    server: 118.20.69.35
-    port: 995
+    server: 121.107.80.58
+    port: 1536
     proto: tcp
     username: vpn
     password: vpn
@@ -549,8 +549,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-09"
     type: openvpn
-    server: 60.124.87.220
-    port: 1743
+    server: 221.245.60.20
+    port: 1599
     proto: tcp
     username: vpn
     password: vpn
@@ -566,8 +566,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-10"
     type: openvpn
-    server: 124.209.182.165
-    port: 1628
+    server: 27.84.184.174
+    port: 1292
     proto: tcp
     username: vpn
     password: vpn
@@ -583,8 +583,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-11"
     type: openvpn
-    server: 112.139.139.111
-    port: 1207
+    server: 153.125.118.19
+    port: 1448
     proto: tcp
     username: vpn
     password: vpn
@@ -600,8 +600,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-12"
     type: openvpn
-    server: 60.36.27.254
-    port: 1601
+    server: 126.77.204.48
+    port: 1688
     proto: tcp
     username: vpn
     password: vpn
@@ -617,8 +617,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-13"
     type: openvpn
-    server: 60.126.0.2
-    port: 1730
+    server: 180.196.186.246
+    port: 1965
     proto: tcp
     username: vpn
     password: vpn
@@ -634,8 +634,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-14"
     type: openvpn
-    server: 61.245.205.8
-    port: 1914
+    server: 122.23.188.196
+    port: 1663
     proto: tcp
     username: vpn
     password: vpn
@@ -651,8 +651,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-15"
     type: openvpn
-    server: 126.77.197.226
-    port: 1386
+    server: 111.89.242.62
+    port: 1753
     proto: tcp
     username: vpn
     password: vpn
@@ -668,8 +668,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-16"
     type: openvpn
-    server: 60.92.47.68
-    port: 1220
+    server: 180.197.244.131
+    port: 1468
     proto: tcp
     username: vpn
     password: vpn
@@ -685,8 +685,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-17"
     type: openvpn
-    server: 106.153.16.152
-    port: 1764
+    server: 118.237.132.45
+    port: 1538
     proto: tcp
     username: vpn
     password: vpn
@@ -702,8 +702,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-18"
     type: openvpn
-    server: 124.44.124.148
-    port: 1482
+    server: 116.220.123.35
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -719,8 +719,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-01"
     type: openvpn
-    server: 61.82.142.104
-    port: 1764
+    server: 118.47.5.5
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -736,8 +736,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-02"
     type: openvpn
-    server: 14.47.68.46
-    port: 1215
+    server: 210.91.176.23
+    port: 1983
     proto: tcp
     username: vpn
     password: vpn
@@ -753,7 +753,7 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-03"
     type: openvpn
-    server: 118.42.53.222
+    server: 121.163.116.13
     port: 995
     proto: tcp
     username: vpn
@@ -770,8 +770,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-04"
     type: openvpn
-    server: 14.45.26.238
-    port: 1579
+    server: 221.165.223.62
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -787,8 +787,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-05"
     type: openvpn
-    server: 183.102.100.152
-    port: 995
+    server: 59.2.25.58
+    port: 1476
     proto: tcp
     username: vpn
     password: vpn
@@ -804,8 +804,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-06"
     type: openvpn
-    server: 121.186.186.97
-    port: 1295
+    server: 221.151.149.159
+    port: 1792
     proto: tcp
     username: vpn
     password: vpn
@@ -821,7 +821,7 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-07"
     type: openvpn
-    server: 121.167.47.64
+    server: 121.154.37.176
     port: 995
     proto: tcp
     username: vpn
@@ -838,8 +838,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-08"
     type: openvpn
-    server: 14.72.158.13
-    port: 1933
+    server: 118.34.210.174
+    port: 1819
     proto: tcp
     username: vpn
     password: vpn
@@ -855,8 +855,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-09"
     type: openvpn
-    server: 121.181.84.155
-    port: 1834
+    server: 175.204.195.177
+    port: 1612
     proto: tcp
     username: vpn
     password: vpn
@@ -872,8 +872,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-10"
     type: openvpn
-    server: 210.222.46.145
-    port: 1588
+    server: 121.136.82.81
+    port: 1915
     proto: tcp
     username: vpn
     password: vpn
@@ -889,8 +889,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-11"
     type: openvpn
-    server: 121.155.163.219
-    port: 1457
+    server: 121.130.218.120
+    port: 1428
     proto: tcp
     username: vpn
     password: vpn
@@ -906,8 +906,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-12"
     type: openvpn
-    server: 219.240.6.118
-    port: 1435
+    server: 112.170.169.64
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -923,7 +923,7 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-13"
     type: openvpn
-    server: 119.203.155.46
+    server: 58.233.215.69
     port: 995
     proto: tcp
     username: vpn
@@ -940,8 +940,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-14"
     type: openvpn
-    server: 61.75.15.61
-    port: 995
+    server: 61.82.114.212
+    port: 1639
     proto: tcp
     username: vpn
     password: vpn
@@ -957,8 +957,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-15"
     type: openvpn
-    server: 121.143.118.210
-    port: 995
+    server: 121.178.234.19
+    port: 443
     proto: tcp
     username: vpn
     password: vpn
@@ -974,8 +974,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-16"
     type: openvpn
-    server: 121.163.20.134
-    port: 1405
+    server: 175.212.9.30
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -991,8 +991,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-17"
     type: openvpn
-    server: 210.113.75.95
-    port: 995
+    server: 59.15.129.198
+    port: 1551
     proto: tcp
     username: vpn
     password: vpn
@@ -1008,8 +1008,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-18"
     type: openvpn
-    server: 211.49.151.5
-    port: 1786
+    server: 58.127.236.242
+    port: 1727
     proto: tcp
     username: vpn
     password: vpn
@@ -1025,8 +1025,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-19"
     type: openvpn
-    server: 121.189.231.253
-    port: 1435
+    server: 121.130.135.22
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -1042,8 +1042,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-20"
     type: openvpn
-    server: 220.127.136.187
-    port: 1985
+    server: 211.197.16.167
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -1059,8 +1059,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-21"
     type: openvpn
-    server: 222.113.226.238
-    port: 995
+    server: 14.33.34.12
+    port: 1470
     proto: tcp
     username: vpn
     password: vpn
@@ -1076,8 +1076,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-22"
     type: openvpn
-    server: 125.130.152.22
-    port: 1251
+    server: 175.123.66.109
+    port: 995
     proto: tcp
     username: vpn
     password: vpn

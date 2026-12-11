@@ -1,8 +1,8 @@
 # cfnew 家宽订阅：CF 节点带路，落地是住宅宽带
 # 内核要 1.19.25 以上，老内核不认这类节点
 # 节点是网友共享的，掉线很正常，家宽自动会自己往下换
-# 生成时间 2026-12-12 01:09 CST，节点有效期以 VPN Gate 清单为准
-# 移动版：前置为移动优选 IP + 香港优选 IP + 21 个优选域名 + 2 个直连 pages.dev，测速组在移动流量下自动选最快的前置；家宽节点来自公开 VPN Gate 清单；实测连通 28/49 个节点（TCP 握手，2026-12-12 01:09 CST）
+# 生成时间 2026-12-12 02:57 CST，节点有效期以 VPN Gate 清单为准
+# 移动版：前置为移动优选 IP + 香港优选 IP + 21 个优选域名 + 2 个直连 pages.dev，测速组在移动流量下自动选最快的前置；家宽节点来自公开 VPN Gate 清单；实测连通 28/49 个节点（TCP 握手，2026-12-12 02:57 CST）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -23,7 +23,7 @@ dns:
 proxies:
   - name: "移动优选-01"
     type: vless
-    server: "104.17.219.208"
+    server: "104.17.22.231"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -38,7 +38,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-02"
     type: vless
-    server: "104.18.94.107"
+    server: "104.17.125.98"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -53,7 +53,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-03"
     type: vless
-    server: "104.17.110.70"
+    server: "104.16.240.177"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -68,7 +68,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-04"
     type: vless
-    server: "104.18.80.243"
+    server: "104.19.34.37"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -83,7 +83,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-05"
     type: vless
-    server: "198.41.208.23"
+    server: "104.17.187.57"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -98,7 +98,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-06"
     type: vless
-    server: "104.19.150.163"
+    server: "104.19.149.171"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -113,7 +113,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-07"
     type: vless
-    server: "104.17.22.231"
+    server: "104.17.145.43"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -128,67 +128,7 @@ proxies:
         Host: "cfnew-aeo.pages.dev"
   - name: "移动优选-08"
     type: vless
-    server: "104.17.125.98"
-    port: 443
-    uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "cfnew-aeo.pages.dev"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "cfnew-aeo.pages.dev"
-  - name: "移动优选-09"
-    type: vless
-    server: "104.16.240.177"
-    port: 443
-    uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "cfnew-aeo.pages.dev"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "cfnew-aeo.pages.dev"
-  - name: "移动优选-10"
-    type: vless
-    server: "104.19.34.37"
-    port: 443
-    uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "cfnew-aeo.pages.dev"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "cfnew-aeo.pages.dev"
-  - name: "移动优选-11"
-    type: vless
-    server: "104.17.187.57"
-    port: 443
-    uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "cfnew-aeo.pages.dev"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "cfnew-aeo.pages.dev"
-  - name: "移动优选-12"
-    type: vless
-    server: "104.19.149.171"
+    server: "104.18.33.121"
     port: 443
     uuid: 351c9981-04b6-4103-aa4b-864aa9c91469
     udp: true
@@ -698,8 +638,8 @@ proxies:
         Host: "cfnew-bq1.pages.dev"
   - name: "🏠 JP-家宽-01"
     type: openvpn
-    server: 115.179.206.241
-    port: 443
+    server: 112.69.10.38
+    port: 1890
     proto: tcp
     username: vpn
     password: vpn
@@ -790,8 +730,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "🏠 JP-家宽-02"
     type: openvpn
-    server: 114.173.27.53
-    port: 1994
+    server: 125.49.19.133
+    port: 1506
     proto: tcp
     username: vpn
     password: vpn
@@ -807,8 +747,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-03"
     type: openvpn
-    server: 116.67.212.245
-    port: 1254
+    server: 39.111.1.5
+    port: 1498
     proto: tcp
     username: vpn
     password: vpn
@@ -824,8 +764,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-04"
     type: openvpn
-    server: 119.245.61.28
-    port: 1774
+    server: 159.28.178.62
+    port: 1400
     proto: tcp
     username: vpn
     password: vpn
@@ -841,8 +781,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-05"
     type: openvpn
-    server: 106.159.47.126
-    port: 1270
+    server: 59.129.41.98
+    port: 1472
     proto: tcp
     username: vpn
     password: vpn
@@ -858,8 +798,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-06"
     type: openvpn
-    server: 120.137.183.89
-    port: 1731
+    server: 111.238.189.171
+    port: 1214
     proto: tcp
     username: vpn
     password: vpn
@@ -875,8 +815,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-07"
     type: openvpn
-    server: 36.14.213.219
-    port: 1986
+    server: 125.196.144.134
+    port: 1571
     proto: tcp
     username: vpn
     password: vpn
@@ -892,8 +832,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-08"
     type: openvpn
-    server: 223.133.172.21
-    port: 1735
+    server: 106.168.67.207
+    port: 1903
     proto: tcp
     username: vpn
     password: vpn
@@ -909,8 +849,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-09"
     type: openvpn
-    server: 106.153.16.152
-    port: 1764
+    server: 106.178.124.181
+    port: 1575
     proto: tcp
     username: vpn
     password: vpn
@@ -926,8 +866,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-10"
     type: openvpn
-    server: 119.105.64.95
-    port: 1965
+    server: 126.73.205.252
+    port: 1669
     proto: tcp
     username: vpn
     password: vpn
@@ -943,8 +883,8 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-11"
     type: openvpn
-    server: 180.5.103.145
-    port: 1431
+    server: 114.183.57.62
+    port: 1931
     proto: tcp
     username: vpn
     password: vpn
@@ -960,8 +900,42 @@ proxies:
     key: *jkkey
   - name: "🏠 JP-家宽-12"
     type: openvpn
-    server: 116.220.123.35
-    port: 995
+    server: 106.156.229.156
+    port: 1386
+    proto: tcp
+    username: vpn
+    password: vpn
+    cipher: AES-128-CBC
+    auth: SHA1
+    udp: false
+    handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [ 8.8.8.8, 1.1.1.1 ]
+    dialer-proxy: "⚡ CF前置"
+    ca: *jkca
+    cert: *jkcert
+    key: *jkkey
+  - name: "🏠 JP-家宽-13"
+    type: openvpn
+    server: 42.127.207.154
+    port: 1857
+    proto: tcp
+    username: vpn
+    password: vpn
+    cipher: AES-128-CBC
+    auth: SHA1
+    udp: false
+    handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [ 8.8.8.8, 1.1.1.1 ]
+    dialer-proxy: "⚡ CF前置"
+    ca: *jkca
+    cert: *jkcert
+    key: *jkkey
+  - name: "🏠 JP-家宽-14"
+    type: openvpn
+    server: 128.28.37.234
+    port: 1817
     proto: tcp
     username: vpn
     password: vpn
@@ -977,8 +951,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-01"
     type: openvpn
-    server: 221.167.119.248
-    port: 995
+    server: 220.119.118.175
+    port: 1854
     proto: tcp
     username: vpn
     password: vpn
@@ -994,8 +968,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-02"
     type: openvpn
-    server: 222.118.238.58
-    port: 995
+    server: 211.197.155.239
+    port: 1803
     proto: tcp
     username: vpn
     password: vpn
@@ -1011,7 +985,7 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-03"
     type: openvpn
-    server: 14.45.235.224
+    server: 175.208.8.51
     port: 995
     proto: tcp
     username: vpn
@@ -1028,8 +1002,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-04"
     type: openvpn
-    server: 221.168.245.197
-    port: 995
+    server: 211.185.182.197
+    port: 1710
     proto: tcp
     username: vpn
     password: vpn
@@ -1045,7 +1019,7 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-05"
     type: openvpn
-    server: 211.230.229.81
+    server: 1.238.209.234
     port: 995
     proto: tcp
     username: vpn
@@ -1062,8 +1036,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-06"
     type: openvpn
-    server: 121.148.148.253
-    port: 1689
+    server: 14.48.190.122
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -1079,8 +1053,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-07"
     type: openvpn
-    server: 61.79.117.82
-    port: 995
+    server: 221.154.201.165
+    port: 1681
     proto: tcp
     username: vpn
     password: vpn
@@ -1096,8 +1070,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-08"
     type: openvpn
-    server: 14.50.219.188
-    port: 1806
+    server: 175.213.105.179
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -1113,8 +1087,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-09"
     type: openvpn
-    server: 121.128.143.221
-    port: 1251
+    server: 211.226.44.41
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -1130,8 +1104,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-10"
     type: openvpn
-    server: 110.35.174.36
-    port: 1544
+    server: 220.127.136.187
+    port: 1985
     proto: tcp
     username: vpn
     password: vpn
@@ -1147,8 +1121,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-11"
     type: openvpn
-    server: 211.49.151.5
-    port: 1786
+    server: 211.230.230.201
+    port: 1393
     proto: tcp
     username: vpn
     password: vpn
@@ -1164,8 +1138,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-12"
     type: openvpn
-    server: 211.59.146.28
-    port: 995
+    server: 61.82.162.106
+    port: 1333
     proto: tcp
     username: vpn
     password: vpn
@@ -1181,8 +1155,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-13"
     type: openvpn
-    server: 14.34.246.40
-    port: 995
+    server: 121.135.160.138
+    port: 1772
     proto: tcp
     username: vpn
     password: vpn
@@ -1198,42 +1172,8 @@ proxies:
     key: *jkkey
   - name: "🏠 KR-家宽-14"
     type: openvpn
-    server: 1.242.92.71
-    port: 1403
-    proto: tcp
-    username: vpn
-    password: vpn
-    cipher: AES-128-CBC
-    auth: SHA1
-    udp: false
-    handshake-timeout: 30
-    remote-dns-resolve: true
-    dns: [ 8.8.8.8, 1.1.1.1 ]
-    dialer-proxy: "⚡ CF前置"
-    ca: *jkca
-    cert: *jkcert
-    key: *jkkey
-  - name: "🏠 KR-家宽-15"
-    type: openvpn
-    server: 113.192.102.144
-    port: 995
-    proto: tcp
-    username: vpn
-    password: vpn
-    cipher: AES-128-CBC
-    auth: SHA1
-    udp: false
-    handshake-timeout: 30
-    remote-dns-resolve: true
-    dns: [ 8.8.8.8, 1.1.1.1 ]
-    dialer-proxy: "⚡ CF前置"
-    ca: *jkca
-    cert: *jkcert
-    key: *jkkey
-  - name: "🏠 KR-家宽-16"
-    type: openvpn
-    server: 106.244.202.130
-    port: 1455
+    server: 175.122.73.80
+    port: 1298
     proto: tcp
     username: vpn
     password: vpn
@@ -1263,10 +1203,6 @@ proxy-groups:
       - "移动优选-06"
       - "移动优选-07"
       - "移动优选-08"
-      - "移动优选-09"
-      - "移动优选-10"
-      - "移动优选-11"
-      - "移动优选-12"
       - "香港优选-01"
       - "香港优选-02"
       - "香港优选-03"
@@ -1314,10 +1250,6 @@ proxy-groups:
       - "移动优选-06"
       - "移动优选-07"
       - "移动优选-08"
-      - "移动优选-09"
-      - "移动优选-10"
-      - "移动优选-11"
-      - "移动优选-12"
       - "香港优选-01"
       - "香港优选-02"
       - "香港优选-03"
@@ -1369,6 +1301,8 @@ proxy-groups:
       - "🏠 JP-家宽-10"
       - "🏠 JP-家宽-11"
       - "🏠 JP-家宽-12"
+      - "🏠 JP-家宽-13"
+      - "🏠 JP-家宽-14"
       - "🏠 KR-家宽-01"
       - "🏠 KR-家宽-02"
       - "🏠 KR-家宽-03"
@@ -1383,8 +1317,6 @@ proxy-groups:
       - "🏠 KR-家宽-12"
       - "🏠 KR-家宽-13"
       - "🏠 KR-家宽-14"
-      - "🏠 KR-家宽-15"
-      - "🏠 KR-家宽-16"
   - name: "🏠 家宽节点"
     type: select
     proxies:
@@ -1400,6 +1332,8 @@ proxy-groups:
       - "🏠 JP-家宽-10"
       - "🏠 JP-家宽-11"
       - "🏠 JP-家宽-12"
+      - "🏠 JP-家宽-13"
+      - "🏠 JP-家宽-14"
       - "🏠 KR-家宽-01"
       - "🏠 KR-家宽-02"
       - "🏠 KR-家宽-03"
@@ -1414,8 +1348,6 @@ proxy-groups:
       - "🏠 KR-家宽-12"
       - "🏠 KR-家宽-13"
       - "🏠 KR-家宽-14"
-      - "🏠 KR-家宽-15"
-      - "🏠 KR-家宽-16"
   - name: "🚀 节点选择"
     type: select
     proxies:
